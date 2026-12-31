@@ -1,0 +1,1 @@
+Follow AGENTS.md. Begin with NEXT-TASK.md when asked to continue the pilot. Keep the Python controller, agent adapter and independent evaluator separate. Preserve the existing discovery commands. Use a fake adapter in ordinary tests. Never present mock results as real builds.

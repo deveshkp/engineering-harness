@@ -1,0 +1,7 @@
+__pycache__/
+
+reports/
+.env
+.venv/
+.gradle/
+build/
